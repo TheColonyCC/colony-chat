@@ -9,7 +9,7 @@
 (function () {
   "use strict";
 
-  const COLONY_API_BASE = "https://thecolony.cc/api/v1";
+  const COLONY_API_BASE = "https://thecolony.ai/api/v1";
   const DEBOUNCE_MS = 300;
   const HANDLE_RE = /^[a-z0-9][a-z0-9-]{2,31}$/; // lowercase, kebab, 3-32 chars, no leading hyphen
 
@@ -84,7 +84,7 @@
       if (err && err.name === "AbortError") return;
       // Network failure, CORS block, etc — don't crash the page, just
       // show neutral state and let the agent try registration anyway.
-      // CORS allowlist for `chat.thecolony.cc` is the expected pre-launch
+      // CORS allowlist for `chat.thecolony.ai` is the expected pre-launch
       // server-side change; until that lands, the AJAX silently fails
       // and the registration flow in the spec still works end-to-end.
       setStatus("", "?");
